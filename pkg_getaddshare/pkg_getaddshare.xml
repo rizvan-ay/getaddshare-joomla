@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<extension type="package" method="upgrade">
+    <name>PKG_GETADDSHARE</name>
+    <packagename>getaddshare</packagename>
+    <author>getaddshare</author>
+    <authorUrl>https://getaddshare.com</authorUrl>
+    <creationDate>2026-12-17</creationDate>
+    <copyright>(C) 2026 getaddshare</copyright>
+    <license>GNU General Public License version 2 or later</license>
+    <version>1.0.3</version>
+    <updateservers>
+        <server type="collection" priority="1" name="GetAddShare Updates">https://getaddshare.com/downloads/getaddshare-joomla-updates.xml</server>
+    </updateservers>
+    <description>PKG_GETADDSHARE_XML_DESCRIPTION</description>
+    <scriptfile>script.php</scriptfile>
+
+    <files folder="packages">
+        <file type="component" id="com_getaddshare">com_getaddshare.zip</file>
+        <file type="plugin" id="getaddshare" group="system">plg_system_getaddshare.zip</file>
+    </files>
+    <languages folder="language">
+        <language tag="ar-AA">ar-AA/pkg_getaddshare.sys.ini</language>
+        <language tag="de-DE">de-DE/pkg_getaddshare.sys.ini</language>
+        <language tag="en-GB">en-GB/pkg_getaddshare.sys.ini</language>
+        <language tag="es-ES">es-ES/pkg_getaddshare.sys.ini</language>
+        <language tag="fr-FR">fr-FR/pkg_getaddshare.sys.ini</language>
+        <language tag="it-IT">it-IT/pkg_getaddshare.sys.ini</language>
+        <language tag="ja-JP">ja-JP/pkg_getaddshare.sys.ini</language>
+        <language tag="pl-PL">pl-PL/pkg_getaddshare.sys.ini</language>
+        <language tag="ru-RU">ru-RU/pkg_getaddshare.sys.ini</language>
+        <language tag="tr-TR">tr-TR/pkg_getaddshare.sys.ini</language>
+        <language tag="zh-CN">zh-CN/pkg_getaddshare.sys.ini</language>
+    </languages>
+</extension>

@@ -1,0 +1,23 @@
+{
+  "$schema": "https://developer.joomla.org/schemas/json-schema/web_assets.json",
+  "name": "com_getaddshare",
+  "version": "1.0.0",
+  "description": "Web assets of the getaddshare Widget Studio.",
+  "license": "GPL-2.0-or-later",
+  "assets": [
+    {
+      "name": "com_getaddshare.studio",
+      "type": "script",
+      "uri": "com_getaddshare/studio.js",
+      "dependencies": ["core"],
+      "attributes": {
+        "defer": true
+      }
+    },
+    {
+      "name": "com_getaddshare.studio",
+      "type": "style",
+      "uri": "com_getaddshare/studio.css"
+    }
+  ]
+}

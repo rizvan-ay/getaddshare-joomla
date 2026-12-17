@@ -1,0 +1,92 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<extension type="component" method="upgrade">
+    <name>COM_GETADDSHARE</name>
+    <author>getaddshare</author>
+    <authorUrl>https://getaddshare.com</authorUrl>
+    <creationDate>2026-12-17</creationDate>
+    <copyright>(C) 2026 getaddshare</copyright>
+    <license>GNU General Public License version 2 or later</license>
+    <version>1.0.3</version>
+    <description>COM_GETADDSHARE_XML_DESCRIPTION</description>
+    <namespace path="src">Getaddshare\Component\Getaddshare</namespace>
+    <php_minimum>8.1</php_minimum>
+
+    <install>
+        <sql>
+            <file driver="mysql" charset="utf8">sql/install.mysql.utf8.sql</file>
+            <file driver="postgresql" charset="utf8">sql/install.postgresql.sql</file>
+        </sql>
+    </install>
+    <uninstall>
+        <sql>
+            <file driver="mysql" charset="utf8">sql/uninstall.mysql.utf8.sql</file>
+            <file driver="postgresql" charset="utf8">sql/uninstall.postgresql.sql</file>
+        </sql>
+    </uninstall>
+    <update>
+        <schemas>
+            <schemapath type="mysql">sql/updates/mysql</schemapath>
+            <schemapath type="postgresql">sql/updates/postgresql</schemapath>
+        </schemas>
+    </update>
+
+    <files folder="site">
+        <folder>src</folder>
+    </files>
+    <languages folder="site/language">
+        <language tag="ar-AA">ar-AA/com_getaddshare.ini</language>
+        <language tag="de-DE">de-DE/com_getaddshare.ini</language>
+        <language tag="en-GB">en-GB/com_getaddshare.ini</language>
+        <language tag="es-ES">es-ES/com_getaddshare.ini</language>
+        <language tag="fr-FR">fr-FR/com_getaddshare.ini</language>
+        <language tag="it-IT">it-IT/com_getaddshare.ini</language>
+        <language tag="ja-JP">ja-JP/com_getaddshare.ini</language>
+        <language tag="pl-PL">pl-PL/com_getaddshare.ini</language>
+        <language tag="ru-RU">ru-RU/com_getaddshare.ini</language>
+        <language tag="tr-TR">tr-TR/com_getaddshare.ini</language>
+        <language tag="zh-CN">zh-CN/com_getaddshare.ini</language>
+    </languages>
+
+    <media destination="com_getaddshare" folder="media">
+        <folder>app</folder>
+        <folder>css</folder>
+        <folder>js</folder>
+        <filename>joomla.asset.json</filename>
+    </media>
+
+    <administration>
+        <menu img="class:fa-share-nodes">COM_GETADDSHARE_MENU</menu>
+        <files folder="admin">
+            <filename>access.xml</filename>
+            <filename>config.xml</filename>
+            <folder>services</folder>
+            <folder>sql</folder>
+            <folder>src</folder>
+            <folder>tmpl</folder>
+        </files>
+        <languages folder="admin/language">
+            <language tag="ar-AA">ar-AA/com_getaddshare.ini</language>
+            <language tag="ar-AA">ar-AA/com_getaddshare.sys.ini</language>
+            <language tag="de-DE">de-DE/com_getaddshare.ini</language>
+            <language tag="de-DE">de-DE/com_getaddshare.sys.ini</language>
+            <language tag="en-GB">en-GB/com_getaddshare.ini</language>
+            <language tag="en-GB">en-GB/com_getaddshare.sys.ini</language>
+            <language tag="es-ES">es-ES/com_getaddshare.ini</language>
+            <language tag="es-ES">es-ES/com_getaddshare.sys.ini</language>
+            <language tag="fr-FR">fr-FR/com_getaddshare.ini</language>
+            <language tag="fr-FR">fr-FR/com_getaddshare.sys.ini</language>
+            <language tag="it-IT">it-IT/com_getaddshare.ini</language>
+            <language tag="it-IT">it-IT/com_getaddshare.sys.ini</language>
+            <language tag="ja-JP">ja-JP/com_getaddshare.ini</language>
+            <language tag="ja-JP">ja-JP/com_getaddshare.sys.ini</language>
+            <language tag="pl-PL">pl-PL/com_getaddshare.ini</language>
+            <language tag="pl-PL">pl-PL/com_getaddshare.sys.ini</language>
+            <language tag="ru-RU">ru-RU/com_getaddshare.ini</language>
+            <language tag="ru-RU">ru-RU/com_getaddshare.sys.ini</language>
+            <language tag="tr-TR">tr-TR/com_getaddshare.ini</language>
+            <language tag="tr-TR">tr-TR/com_getaddshare.sys.ini</language>
+            <language tag="zh-CN">zh-CN/com_getaddshare.ini</language>
+            <language tag="zh-CN">zh-CN/com_getaddshare.sys.ini</language>
+        </languages>
+    </administration>
+</extension>

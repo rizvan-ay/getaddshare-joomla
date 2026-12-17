@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<extension type="plugin" group="system" method="upgrade">
+    <name>PLG_SYSTEM_GETADDSHARE</name>
+    <author>getaddshare</author>
+    <authorUrl>https://getaddshare.com</authorUrl>
+    <creationDate>2026-12-17</creationDate>
+    <copyright>(C) 2026 getaddshare</copyright>
+    <license>GNU General Public License version 2 or later</license>
+    <version>1.0.3</version>
+    <description>PLG_SYSTEM_GETADDSHARE_XML_DESCRIPTION</description>
+    <namespace path="src">Getaddshare\Plugin\System\Getaddshare</namespace>
+    <php_minimum>8.1</php_minimum>
+
+    <files>
+        <folder>services</folder>
+        <folder plugin="getaddshare">src</folder>
+    </files>
+    <languages folder="language">
+        <language tag="ar-AA">ar-AA/plg_system_getaddshare.ini</language>
+        <language tag="ar-AA">ar-AA/plg_system_getaddshare.sys.ini</language>
+        <language tag="de-DE">de-DE/plg_system_getaddshare.ini</language>
+        <language tag="de-DE">de-DE/plg_system_getaddshare.sys.ini</language>
+        <language tag="en-GB">en-GB/plg_system_getaddshare.ini</language>
+        <language tag="en-GB">en-GB/plg_system_getaddshare.sys.ini</language>
+        <language tag="es-ES">es-ES/plg_system_getaddshare.ini</language>
+        <language tag="es-ES">es-ES/plg_system_getaddshare.sys.ini</language>
+        <language tag="fr-FR">fr-FR/plg_system_getaddshare.ini</language>
+        <language tag="fr-FR">fr-FR/plg_system_getaddshare.sys.ini</language>
+        <language tag="it-IT">it-IT/plg_system_getaddshare.ini</language>
+        <language tag="it-IT">it-IT/plg_system_getaddshare.sys.ini</language>
+        <language tag="ja-JP">ja-JP/plg_system_getaddshare.ini</language>
+        <language tag="ja-JP">ja-JP/plg_system_getaddshare.sys.ini</language>
+        <language tag="pl-PL">pl-PL/plg_system_getaddshare.ini</language>
+        <language tag="pl-PL">pl-PL/plg_system_getaddshare.sys.ini</language>
+        <language tag="ru-RU">ru-RU/plg_system_getaddshare.ini</language>
+        <language tag="ru-RU">ru-RU/plg_system_getaddshare.sys.ini</language>
+        <language tag="tr-TR">tr-TR/plg_system_getaddshare.ini</language>
+        <language tag="tr-TR">tr-TR/plg_system_getaddshare.sys.ini</language>
+        <language tag="zh-CN">zh-CN/plg_system_getaddshare.ini</language>
+        <language tag="zh-CN">zh-CN/plg_system_getaddshare.sys.ini</language>
+    </languages>
+</extension>

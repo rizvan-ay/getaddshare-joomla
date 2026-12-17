@@ -1,0 +1,1 @@
+-- Initial schema version. The tables are created by install.postgresql.sql.
